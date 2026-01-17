@@ -1,4 +1,8 @@
 sample file for git
 second line
 Third line
+<<<<<<< Updated upstream
 5th line
+=======
+4th line
+>>>>>>> Stashed changes
